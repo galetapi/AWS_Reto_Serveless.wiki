@@ -4,8 +4,6 @@ Es una aplicación web sin servidor la cual permite al usuario solicitar paseO e
 
 ![AWS](https://d2ms8rpfqc4h24.cloudfront.net/amazon_web_services_73a55e2b43.png)
 
-
-
 ## Arquitectura de la aplicación
 
 La arquitectura de la aplicación utiliza AWS Lambda, Amazon API Gateway, Amazon DynamoDB, Amazon Cognito y la consola de AWS Amplify
