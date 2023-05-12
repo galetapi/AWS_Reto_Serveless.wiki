@@ -69,6 +69,39 @@ ya con lo anterior subimos la información a nuestro repositorio remoto
 ### Recomendación: Recordar los pasos de git anteriormente mencionados ya que se usaran para pasos posteriores. 
 
 
+## AWS Amplify
 
+Nos dirigimos al servicio aws amplify damos click en nueva aplicación y seleccionamos alojar aplicación web 
+
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/898568ea-af0a-4a6c-bdfa-f120b5a89f28)
+
+luego seleccionamos AWS CodeCommit y damos continuar 
+
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/554fad75-613a-4605-9165-1953895aeb36)
+
+pasamos a seleccionar el repositorio y damos siguiente
+
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/724fce2c-4322-46a7-acd7-7fbe88723a8a)
+
+dejamos los valores predeterminados, y seleccionamos la casilla Permitir que AWS Amplify implemente automáticamente todos los archivos alojados en el directorio raíz de su proyecto y seleccione Siguiente
+
+damos una revision y guardar e implemetar, esperamos unos minutos 
+
+[despliegue-aws](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/despliegue%20de%20codigo.png?csf=1&web=1&e=c4SpZI)
+
+aplicativo desplegado 
+
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/3604feea-3615-4249-8293-e82ef51fab46)
+
+Luego para efectos de prueba nos dirigimos a nuestro archivo index.html (puede utilizar el editor de su preferencia para modificar el archivo) y cambiamos el titulo
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/b13abc22-59af-4f56-a729-44c1d2183d75)
+por
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/bae1f466-208f-4c58-8fb6-733e8fa07814)
+
+
+luego hacemos de la recomendación anteriormente mencionada de git (esto se debe hacer para subir los cambios)
+y abrimos otra vez la pestaña del navegador y el titulo cambio 
+
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/3e3af389-e02e-4e85-b81b-6164736ee014)
 
 
