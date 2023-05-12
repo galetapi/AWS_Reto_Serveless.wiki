@@ -26,6 +26,7 @@ Vaya a la página Tablas en la consola de DynamoDB y espere a que se complete la
 Desplácese hasta la parte inferior de la sección Resumen de su nueva tabla y elija Información adicional . Tenga en cuenta el ARN. Lo utilizará en la siguiente sección.
 
 ## AWS IAM
+
 En consola ahora nos dirigimos a servicio IAM 
 
 nos dirigimos a crear un rol llamado WildRydesLambda y le otorgamos los permisos necesarios para dynamodb(AWSLambdaBasicExecutionRole) y lambda (DynamoDB).
@@ -38,6 +39,7 @@ nos dirigimos a crear un rol llamado WildRydesLambda y le otorgamos los permisos
 Elija en consola de aws y luego seleccione Lambda 
 
 Haga clic en Crear función
+
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/acb4cbbd-1acb-4bc9-8aeb-f2c4c5455922)
 
 Mantenga seleccionada la tarjeta predeterminada Autor desde cero
@@ -46,9 +48,11 @@ Seleccione Node.js 16.x  para el tiempo de ejecución (las versiones más recien
 Asegúrese de que Usar un rol existente esté seleccionado en el menú desplegable Cambiar rol de ejecución predeterminado
 Seleccione WildRydesLambda en el menú desplegable Rol existente
 Haga clic en Crear función
+
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/c6ce0fac-e7a6-41ad-9d40-3590c6f3be45)
 
 una vez creada abrimos la funcion y nos dirigimos hacia abajo hasta la parte de codigo y reemplace el código existente en el editor de código index.js con el contenido de [requestUnicorn.js](https://webapp.serverlessworkshops.io/serverlessbackend/lambda/requestUnicorn.js)
+
 Elija Deploy
 
 
