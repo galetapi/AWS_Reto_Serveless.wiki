@@ -76,6 +76,11 @@ Elija Guardar
 
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/f1e9f566-7c99-46c9-a8bc-3cee9bbf5d57)
 
+En la pantalla principal de edición de funciones, haga clic en Prueba con TestRequestEvent seleccionado en el menú desplegable
+validación Resultado de la ejecución
+Verifique que la ejecución se haya realizado correctamente y que el resultado de la función sea similar al siguiente
+
+[verificación de ejecución correctamente ](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/validacion%20resultado%20ejecucion%20201.png?csf=1&web=1&e=Qf831n)
 
 
 
