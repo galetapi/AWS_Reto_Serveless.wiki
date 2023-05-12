@@ -11,6 +11,7 @@ Esta es la arquitectura a usar en el modulo de AWS
 ## Dynamodb
 lo primero debemos ir a la consola de Amazon DynamoDB para crear una nueva tabla de DynamoDB vale la redundancia 
 una vez hay elija Crear tabla.
+
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/6a8358fb-fc58-4914-859b-980fa7ad853a)
 
 Ingrese Rides para el nombre de la tabla. Este campo distingue entre mayúsculas y minúsculas
@@ -54,5 +55,27 @@ Haga clic en Crear función
 una vez creada abrimos la funcion y nos dirigimos hacia abajo hasta la parte de codigo y reemplace el código existente en el editor de código index.js con el contenido de [requestUnicorn.js](https://webapp.serverlessworkshops.io/serverlessbackend/lambda/requestUnicorn.js)
 
 Elija Deploy
+
+[implementacion lambda](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/implementacion%20funcion%20lambda.png?csf=1&web=1&e=nfLqhk)
+
+Validación de Implementación 
+
+Para esta parte, probará la función que creó con la consola de AWS Lambda
+
+En la pantalla de edición principal de su función, seleccione Prueba y elija Configurar evento de prueba en el menú desplegable
+
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/c0423372-d4cf-4132-bae8-3c2dbe5af9d9)
+
+Mantén seleccionado Crear nuevo evento 
+Ingrese TestRequestEvent en el campo Nombre del evento
+Copie y pegue el siguiente evento de prueba en el editor
+
+[testrequestevent](https://xpertgroup1-my.sharepoint.com/:t:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/testrequestevent.txt?csf=1&web=1&e=eSf1us)
+
+Elija Guardar
+
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/f1e9f566-7c99-46c9-a8bc-3cee9bbf5d57)
+
+
 
 
