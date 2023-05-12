@@ -96,7 +96,7 @@ aplicativo desplegado
 Luego para efectos de prueba nos dirigimos a nuestro archivo index.html (puede utilizar el editor de su preferencia para modificar el archivo) y cambiamos el titulo
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/b13abc22-59af-4f56-a729-44c1d2183d75)
 
-por
+por el titulo
 
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/bae1f466-208f-4c58-8fb6-733e8fa07814)
 
