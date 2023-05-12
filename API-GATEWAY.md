@@ -20,7 +20,7 @@ Elija Crear API
 
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/66c41d35-ba9e-4881-a680-b8b9619b3094)
 
-api creada 
+## api creada 
 
 [api gateway](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/API%20Gateway%20creada.png?csf=1&web=1&e=FNqtZ5)
 
@@ -49,13 +49,13 @@ Cuando se le solicite otorgar permiso a Amazon API Gateway para invocar su funci
 
 [integración función](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/integracion%20funcion%20lambda.png?csf=1&web=1&e=jFHLgt)
 
-api verificacion
+## api verificacion
 
 [comprobacion lambda](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/comprobacion%20lambda.png?csf=1&web=1&e=sLmfad)
 
 antes de hacer lo anterior tomar en cuenta la nota
 
-Nota: en este caso no aparecerá el WildRydes , ya que se debe crear primero la autorización para la solicitud de método esto lo hacemos en Autorizadores 
+### Nota: en este caso no aparecerá el WildRydes , ya que se debe crear primero la autorización para la solicitud de método esto lo hacemos en Autorizadores 
 
 [autorizador metodo](https://xpertgroup1-my.sharepoint.com/:i:/r/personal/daniel_galeano_xpertgroup_co/Documents/aws-imgs/autorizador%20metodo.png?csf=1&web=1&e=MaCBdB)
 
@@ -80,6 +80,7 @@ Actualice la configuración de invoqueUrl bajo la clave api en el archivo config
 
 luego de realizar lo anterior pasamos a realizar la Recomendación anteriormente mencionada de git (esto se debe hacer para subir los cambios del config invoke URL)
 
+## Actualizacion
 Actualizamos la versión de ArcGIS JS de 4.3 a 4.6 (las versiones más nuevas no funcionarán en este tutorial) en el archivo ride.html como:
 
 ![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/413e6c41-ac04-471b-9fe0-5c825d8773a8)
