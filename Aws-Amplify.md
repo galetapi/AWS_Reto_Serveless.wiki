@@ -5,6 +5,10 @@ Este modulo ya vamos implementar el sitio web estático, con todo su contenido H
 ![aws amplify](https://miro.medium.com/max/306/1*bMJmG3rEtmXP_LS-wYA8NQ.png)
 
 
-Esta es la arquitectura a usar en el modulo 
+Esta es la arquitectura a usar en el modulo de AWS 
 
-![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/e5ee9560-d389-4348-b794-74a302e347ca)
+![image](https://github.com/galetapi/AWS_Reto_Serveless/assets/60171234/a6856758-5f8a-4089-a3e5-900335fafe45)
+
+
+
+
