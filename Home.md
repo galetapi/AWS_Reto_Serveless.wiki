@@ -1,6 +1,8 @@
 # Aplicación Web sin servidor
 
-Es una aplicación web sin servidor la cual permite al usuario solicitar pasear en unicornio dando una ubicación especifica.
+Es una aplicación web sin servidor la cual permite al usuario solicitar paseO en unicornio dando una ubicación especifica del mapa.
+
+![AWS](https://d2ms8rpfqc4h24.cloudfront.net/amazon_web_services_73a55e2b43.png)
 
 ## Arquitectura de la aplicación
 
